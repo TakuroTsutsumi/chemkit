@@ -3,7 +3,7 @@ requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "chemkit"
+name = "pychemkit"
 dynamic = ["version"]
 description = "Atomic data, physical constants, and unit conversions for computational chemistry."
 readme = "README.md"

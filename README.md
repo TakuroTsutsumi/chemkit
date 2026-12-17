@@ -6,8 +6,10 @@ NumPy, and pandas.
 
 ## Installation
 
+Install the `pychemkit` distribution from PyPI and import it as `chemkit` in Python.
+
 ```bash
-python -m pip install chemkit
+python -m pip install pychemkit
 ```
 
 To install from a checkout, run `python -m pip install .` in the repository root.
