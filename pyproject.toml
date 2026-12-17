@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "chemkit"
+dynamic = ["version"]
+description = "Atomic data, physical constants, and unit conversions for computational chemistry."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE", "DATA_SOURCE.md"]
+authors = [{name = "Takuro Tsutsumi"}]
+keywords = ["computational chemistry", "atomic data", "unit conversion"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Chemistry",
+]
+dependencies = ["numpy", "pandas"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/TakuroTsutsumi/chemkit"
+Issues = "https://github.com/TakuroTsutsumi/chemkit/issues"
+
+[tool.setuptools.dynamic]
+version = {attr = "chemkit.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["chemkit"]
+namespaces = false
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
